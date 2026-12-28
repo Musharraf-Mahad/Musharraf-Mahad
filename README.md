@@ -14,11 +14,11 @@
 <h1 align="center">Hi 👋, I'm Musharraf Mahad</h1>
 
 <h3 align="center">
-  Full Stack AI Engineer | MERN Stack Developer
+  Full Stack Engineer | MERN Stack Developer
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=BB86FC&center=true&vCenter=true&width=600&lines=Full+Stack+AI+Engineer;MERN+Stack+Developer;Building+AI-Powered+Applications;Always+Learning+%26+Building" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=BB86FC&center=true&vCenter=true&width=600&lines=Full+Stack+Engineer;MERN+Stack+Developer;Building+AI-Powered+Applications;Always+Learning+%26+Building" alt="Typing SVG" />
 </p>
 
 ---
@@ -51,13 +51,10 @@
 
 ## 👨‍💻 About Me
 
-I'm **Musharraf Mahad**, a Software Engineering student and aspiring **Full Stack AI Engineer** passionate about building modern web applications and intelligent software solutions.
-
-My primary focus is **MERN Stack development and Artificial Intelligence**, combining frontend, backend, databases, and emerging AI technologies to create practical applications.
+I'm **Musharraf Mahad**, a Software Engineering student and aspiring **Full Stack Engineer** passionate about building modern web applications and intelligent software solutions.
 
 - 🎓 Software Engineer.
 - 💻 MERN Stack Developer.
-- 🤖 Passionate about Artificial Intelligence and AI Agents.
 - 🌐 Building full-stack web applications.
 - 🚀 Exploring AI-powered software solutions.
 - 🎯 Goal: Become a professional Full Stack AI Engineer.
@@ -118,7 +115,7 @@ My primary focus is **MERN Stack development and Artificial Intelligence**, comb
 <h2 align="center">⚡ Quick Info</h2>
 
 <p align="center">
-  💻 <b>MERN Stack Developer</b> &nbsp; | &nbsp; 🤖 <b>AI Engineer</b>
+  💻 <b>MERN Stack Developer</b> &nbsp; | &nbsp; 🤖 <b>Full Stack Engineer </b>
 </p>
 
 <p align="center">
